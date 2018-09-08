@@ -12,8 +12,7 @@ function getGithubInfo(user) {
     let url = "https://api.github.com/search/users?q=" + user;
     oReq.open("GET",url,false);
     oReq.send();
-
-return oReq;
+    return oReq;
 }
 function showUser(user) {
 
