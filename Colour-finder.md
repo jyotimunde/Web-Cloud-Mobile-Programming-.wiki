@@ -1,8 +1,8 @@
 The colour finder output I got is- 
-![](https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP3/Github%20finder/Documentation/user%20search.PNG)
+![](https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP3/Color%20picker/Documentation/colour%20picker.PNG)
 
-User not found- 
-![](https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP3/Github%20finder/Documentation/user%20not%20found.PNG)
+adding to favorite-
+https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP3/Color%20picker/Documentation/output.PNG
 
 Code- 
 
