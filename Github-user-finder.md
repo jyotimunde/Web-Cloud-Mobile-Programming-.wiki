@@ -2,8 +2,7 @@ User search
 ![](https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP3/Github%20finder/Documentation/user%20search.PNG)
 
 User not found- 
-https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP3/Github%20finder/Documentation/user%20not%20found.PNG
-
+![](https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP3/Github%20finder/Documentation/user%20not%20found.PNG)
 Code-
 function getGithubInfo(user) {
     //1. Create an instance of XMLHttpRequest class and send a GET request using it. The function should finally return the object(it now contains the response!)
