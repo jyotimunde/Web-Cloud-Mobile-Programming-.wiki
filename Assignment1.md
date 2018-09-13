@@ -54,7 +54,6 @@ Code for final -
 </div>
 <body>
 </body>
-
 Code for subcategory- They are same for all
 <!DOCTYPE html>
 <html lang="en">
