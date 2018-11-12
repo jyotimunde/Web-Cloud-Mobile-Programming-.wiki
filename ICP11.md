@@ -16,7 +16,7 @@
 * ![](https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP11/Documentation/Recoording.PNG)
 
 *  Storage1-
-* https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP11/Documentation/Storage%201.PNG
+* ![](https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP11/Documentation/Storage%201.PNG)
 
 *  Storage2-
 *  ![](https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP11/Documentation/Storage%202.PNG)
