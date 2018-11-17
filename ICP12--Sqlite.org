@@ -1,0 +1,12 @@
+* 1) Sqlite- I have added Updated and Delete function in Employee code
+* 2) Code link [[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP12/Source/SQLite/SQLite/app/src/main/java/com/vijaya/sqlite/EmployeeActivity.java][Employee Code]]
+* 3) Adding Employer Details
+* [[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP12/Documentation/SQL/Employer%20details.PNG]]
+* 4) Adding Employee Details
+* [[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP12/Documentation/SQL/employee%20details.PNG]]
+* 5) Employee Details Saved
+* [[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP12/Documentation/SQL/employee%20saved.PNG]]
+* 6) Employee details Updated
+* [[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP12/Documentation/SQL/employee%20upted.PNG]]
+* 7) Employee Details Deleted
+* [[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP12/Documentation/SQL/employee%20deleted.PNG]]
