@@ -1,0 +1,10 @@
+* 1) Firebase- Added Logout button
+* 2) Code- [[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP12/Source/Firebase/Firebase/app/src/main/java/com/vijaya/firebase/HomeActivity.java][ Homeactivity]]
+* 3) Homepage-
+[[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP12/Documentation/Firebase/Homepage.PNG]]
+* 4) Sign up-
+[[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP12/Documentation/Firebase/Sign%20up.PNG]]
+* 5) Sign in-
+[[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP12/Documentation/Firebase/Sign%20in.PNG]]
+* 6) Realtime Database-
+[[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP12/Documentation/Firebase/Realtime%20Database.PNG]]
