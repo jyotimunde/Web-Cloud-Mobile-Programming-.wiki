@@ -1,0 +1,18 @@
+* 1) Code link- [[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/tree/master/Assignment4/Mobile_Lesson4%20(1)/Mobile_Lesson4/AndroidHardware/app/src/main/java/com/example/vijaya/androidhardware][Main Code]]
+* 2) Output-
+* 3) Homepage-
+[[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/Assignment4/Documentation/Main%20page.PNG]]
+* 4)News Page- 
+[[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/Assignment4/Documentation/News%20Page.PNG]]
+* 5)Camera -
+[[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/Assignment4/Documentation/Camera%20Home%20page.PNG]]
+* 6)Photo Captured-
+[[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/Assignment4/Documentation/Photo%20Taken.PNG]]
+* 7)Start Recording-
+[[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/Assignment4/Documentation/Photo%20Taken.PNG]]
+* 8)Stop Recording-
+[[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/Assignment4/Documentation/Stop%20Recording.PNG]]
+* 9)File Saving-
+[[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/Assignment4/Documentation/File%20save.PNG]]
+* 10)File Saved-
+[[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/Assignment4/Documentation/Saved%20file%20open.PNG]]
