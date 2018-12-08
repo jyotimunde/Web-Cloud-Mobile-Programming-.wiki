@@ -1,0 +1,7 @@
+1) Code- [[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/tree/master/ICP14/Mobile_Lesson7/source%20code/SampleCalendarApp/app/src/main/java/rashmi/umkc/edu/samplecalendarapp][Code link]]
+2) Video- [[https://youtu.be/i8lBSZZ_rpw][Video Link]]
+3) Generating APK-
+* [[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP14/Documents/new%20key.PNG]]
+* [[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP14/Documents/key%20generate.PNG]]
+* [[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP14/Documents/final.PNG]]
+[[https://github.com/jyotimunde/Web-Cloud-Mobile-Programming-/blob/master/ICP14/Documents/APK%20generated.PNG]]
